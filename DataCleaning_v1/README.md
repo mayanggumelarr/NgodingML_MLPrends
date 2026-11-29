@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="badge_mlprends.png" alt="Badge MLPrends - Data Cleaning dengan Pandas" width="220"/>
+  <img src="badge_mlprends_data_cleaning.png" alt="Badge MLPrends - Data Cleaning dengan Pandas" width="220"/>
 </p>
 
 <h1 align="center">🦊 MLPrends: Data Cleaning dengan Pandas</h1>
