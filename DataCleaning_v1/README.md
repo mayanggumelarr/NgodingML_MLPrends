@@ -30,7 +30,7 @@ mlprends-data-cleaning-pandas/
 ├── README.md                          ← kamu lagi di sini
 ├── Materi_Data_Cleaning_Pandas.pdf    ← modul materi (3 halaman)
 ├── Latihan_Data_Cleaning_Pandas.ipynb ← latihan + 2 study case + dataset + kunci jawaban
-└── badge_mlprends.png                 ← badge reward 🏆
+└── badge_mlprends_data_cleaning.png   ← badge reward 🏆
 ```
 
 | File | Fungsi |
@@ -84,7 +84,7 @@ jupyter notebook Latihan_Data_Cleaning_Pandas.ipynb
 
 ## 🏆 Dapat Badge-nya!
 
-Sudah ✅ semua? Selamat! Pakai `badge_mlprends.png` sebagai tanda kamu berhasil belajar hal baru. Upload ke media sosial dan tag **MLPrends** 🦊
+Sudah ✅ semua? Selamat! Pakai `badge_mlprends_data_cleaning.png` sebagai tanda kamu berhasil belajar hal baru. Upload ke media sosial dan tag **MLPrends** 🦊
 
 ## 🤝 Kontribusi
 
