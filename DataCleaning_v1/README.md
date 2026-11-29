@@ -26,7 +26,7 @@ Data di dunia nyata itu jarang bersih. Sebelum dipakai buat machine learning, da
 ## 📦 Isi Repo
 
 ```
-mlprends-data-cleaning-pandas/
+DataCleaning_v1/
 ├── README.md                          ← kamu lagi di sini
 ├── Materi_Data_Cleaning_Pandas.pdf    ← modul materi (3 halaman)
 ├── Latihan_Data_Cleaning_Pandas.ipynb ← latihan + 2 study case + dataset + kunci jawaban
@@ -55,8 +55,8 @@ Setiap soal punya sel `assert` yang akan menampilkan ✅ kalau jawabanmu benar.
 
 ### Opsi 2: Di komputer sendiri
 ```bash
-git clone https://github.com/<username-kamu>/mlprends-data-cleaning-pandas.git
-cd mlprends-data-cleaning-pandas
+git clone https://github.com/mayanggumelarr/NgodingML_MLPrends.git
+cd DataCleaning_v1
 pip install pandas jupyter
 jupyter notebook Latihan_Data_Cleaning_Pandas.ipynb
 ```
