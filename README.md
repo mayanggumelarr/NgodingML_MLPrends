@@ -1,2 +1,2 @@
 # NgodingML bareng Mbak2 ML dan MLPrends
-All code for my MLPrends here
+All code for my MLPrends here (GRATISSS BUAT MLPrends)
